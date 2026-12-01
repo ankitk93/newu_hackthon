@@ -1,0 +1,9 @@
+{
+    "editor.fontWeight": "bold",
+    "editor.fontVariations": false,
+    "editor.fontSize": 15,
+    "editor.formatOnPaste": true,
+    "editor.formatOnSave": true,
+    "editor.formatOnType": true,
+    "editor.fontLigatures": false
+}

@@ -1,0 +1,17 @@
+name: network_module
+description: Plug-and-play network module with Dio and configurable interceptors.
+version: 1.0.0
+publish_to: 'none'
+
+environment:
+  sdk: ">=3.0.0 <4.0.0"
+
+dependencies:
+  dio: ^5.7.0
+  connectivity_plus: ^6.1.4
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter:
+    sdk: flutter
